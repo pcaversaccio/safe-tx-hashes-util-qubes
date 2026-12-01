@@ -8,9 +8,9 @@ install_foundry:
         set -Eeuo pipefail
 
         declare -A HASHES
-        HASHES["v1.9.0"]="8d17599b42e3139f1a9c171be3798c4ed8e743ae17b84cc3435e57bf2a51ae99" # See https://github.com/foundry-rs/foundry/releases/tag/v1.9.0.
+        HASHES["v1.10.1"]="577ba5548f74748c7e75bd324a98084b8812b1a34001b5c9527c832975ad06bc" # See https://github.com/foundry-rs/foundry/releases/tag/v1.10.1.
 
-        readonly VERSION="v1.9.0"
+        readonly VERSION="v1.10.1"
         echo "[Foundry] Installing Foundry version \`${VERSION}\`..."
 
         mkdir -p /opt/foundry
